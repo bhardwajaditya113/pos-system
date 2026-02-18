@@ -1,0 +1,25 @@
+<?php
+// SQL Server Database Configuration
+// Update your main config to use this
+
+$db['sqlsrv'] = array(
+    'dsn'   => '',
+    'hostname' => 'db-infinityloop-production.database.windows.net',
+    'username' => 'infinityloopadmin',
+    'password' => '', // Add password from azure-infrastructure/.mysql-password.txt
+    'database' => 'pos_system',
+    'dbdriver' => 'sqlsrv',
+    'dbprefix' => '',
+    'pconnect' => FALSE,
+    'db_debug' => (ENVIRONMENT !== 'production'),
+    'cache_on' => FALSE,
+    'cachedir' => '',
+    'char_set' => 'utf8',
+    'dbcollat' => 'utf8_general_ci',
+    'swap_pre' => '',
+    'encrypt' => TRUE,
+    'compress' => FALSE,
+    'stricton' => FALSE,
+    'failover' => array(),
+    'save_queries' => TRUE
+);
